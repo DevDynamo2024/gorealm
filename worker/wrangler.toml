@@ -1,0 +1,21 @@
+name = "go-master-api"
+main = "index.ts"
+compatibility_date = "2024-12-01"
+
+[[kv_namespaces]]
+binding = "GO_KV"
+id = "bedc60ae7c9748cc940a67a97393a883"
+
+[durable_objects]
+bindings = [
+  { name = "GAME_ROOMS", class_name = "GameRoom" },
+  { name = "LOBBY", class_name = "LobbyHub" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["GameRoom"]
+
+[[migrations]]
+tag = "v2"
+new_classes = ["LobbyHub"]
